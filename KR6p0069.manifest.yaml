@@ -1,0 +1,255 @@
+canonical_identifier: bkk:krp/KR6p0069/v1
+canonical_location: https://kanripo.org/bkk/KR6p0069/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨慈要語
+  identifiers:
+    alt_id:
+    - X61n1166
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X61/X61n1166.xml
+    old_id: X61n1166
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0069_000.yaml, hash: 'sha256:d4cf62d323e2351e45aa515b12e6a289e49aa78a3ebc1759ee5ab0cc26247ed9'}
+  - {seq: 1, filename: KR6p0069_001.yaml, hash: 'sha256:47d62028d3cc8c680a7d5b567d1411d60c5df5d5e7e6cfd9ccb49a3ff75bf835'}
+  - {seq: 2, filename: KR6p0069_002.yaml, hash: 'sha256:5b2b9024e0d0d385edc6d79c4f06cdb2d7166f4cc29ddb44a80da6e08050f01e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0069_000.markers.yaml, hash: 'sha256:f161efc033bc4241d19ab13f53b07b47e2a9fea8098d04aadcfa1fa289ea3e26'}
+  - {seq: 1, role: markers, filename: assets/KR6p0069_001.markers.yaml, hash: 'sha256:cf408835dc7375e42308ad5b8b58275d601f4ca458e745c77e882476aca5b966'}
+  - {seq: 2, role: markers, filename: assets/KR6p0069_002.markers.yaml, hash: 'sha256:7fd00566d1fa483d3173128e572e627871c123b7d262f747814a11f0ba44b115'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0069_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1166-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0069_X_000-mulu-2
+    span:
+    - front
+    - 298
+    - 298
+  label: No. 1166-B 永覺師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0069_X_000-mulu-3
+    span:
+    - front
+    - 550
+    - 550
+  label: No. 1166-C 淨慈要語序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0069_X_000-mulu-4
+    span:
+    - front
+    - 1168
+    - 1168
+  label: 淨慈要語目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 7612
+  label: 淨慈要語卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 淨門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 淨土教源
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-3
+    span:
+    - body
+    - 827
+    - 827
+  label: 念佛正信
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-4
+    span:
+    - body
+    - 1333
+    - 1333
+  label: 念佛正行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-5
+    span:
+    - body
+    - 1692
+    - 1692
+  label: 兼修眾福
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-6
+    span:
+    - body
+    - 2034
+    - 2034
+  label: 念佛正願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-7
+    span:
+    - body
+    - 2274
+    - 2274
+  label: 臨終正念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-8
+    span:
+    - body
+    - 2798
+    - 2798
+  label: 兩土難易
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0069_X_001-mulu-9
+    span:
+    - body
+    - 3238
+    - 3238
+  label: 淨土辨疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 7769
+  label: 淨慈要語卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 慈門
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 戒殺生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-3
+    span:
+    - body
+    - 930
+    - 930
+  label: 戒溺女
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-4
+    span:
+    - body
+    - 1608
+    - 1608
+  label: 勸放生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-5
+    span:
+    - body
+    - 2050
+    - 2050
+  label: 戒殺辨疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-6
+    span:
+    - body
+    - 5795
+    - 5795
+  label: 殺生烱戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6p0069_X_002-mulu-7
+    span:
+    - body
+    - 7543
+    - 7543
+  label: No. 1166-D 淨慈要語䟦
+  type: mulu
+  level: 1
+hash: sha256:fd35ef57da777662cb027d1b1fbc6af89fb7c3c142162176c0a3ec32a5359c0c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
