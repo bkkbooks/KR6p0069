@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0069_000-X.yaml, hash: 'sha256:fa3142094f74f8627daee3f7f2367cdf8341218eb656eea6543c9cfc3851589d'}
+  - {seq: 0, filename: KR6p0069_000-X.yaml, hash: 'sha256:220b9c745ba63ff614c858144b71c594a407918af46d71237e94744c84682dee'}
   - {seq: 1, filename: KR6p0069_001-X.yaml, hash: 'sha256:3c3d26be3d2e48d3653b00dfc7895a48406972167c2d89ef560451dd35bf9794'}
   - {seq: 2, filename: KR6p0069_002-X.yaml, hash: 'sha256:0cdf0d546685b07bbaeb8e53dd2525397c5dea4ecc3933375311723c2b10cfbc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0069_000-X.markers.yaml, hash: 'sha256:3eb248bcf70ab1c2de7c9132987415dd0b155272ac5ed64be262cf05d277280e'}
+  - {seq: 0, role: markers, filename: assets/KR6p0069_000-X.markers.yaml, hash: 'sha256:89e56ab9dac6813a01c694c564c364ebae5039ad6cac0f7dd82ad5cb15eb6b62'}
   - {seq: 1, role: markers, filename: assets/KR6p0069_001-X.markers.yaml, hash: 'sha256:09cd7dced1b8a784d8f3dd3e38e252043b134a48d7be9447411b725b24c0d081'}
   - {seq: 2, role: markers, filename: assets/KR6p0069_002-X.markers.yaml, hash: 'sha256:24da70121b79968abf3a5e9598c7b020cf8663b18e9170afb0955da70b03e34c'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0069_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1166-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0069_X_000-mulu-2
     span:
-    - front
+    - body
     - 298
     - 298
   label: No. 1166-B 永覺師傳
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0069_X_000-mulu-3
     span:
-    - front
+    - body
     - 550
     - 550
   label: No. 1166-C 淨慈要語序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0069_X_000-mulu-4
     span:
-    - front
+    - body
     - 1168
     - 1168
   label: 淨慈要語目次
@@ -247,4 +247,4 @@ table_of_contents:
   label: No. 1166-D 淨慈要語䟦
   type: mulu
   level: 1
-hash: sha256:ad5345a9188d47b19b487bf73b3b40efa4e41476b7c9027277ba6e68b87700fd
+hash: sha256:71b4bcd3b31bcf178282cb693c29d8d5d21d688cef3ad3d68cda4f0fdfddc105
